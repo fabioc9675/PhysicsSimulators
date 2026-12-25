@@ -1,0 +1,4 @@
+Nombre de la simulación: Simulador Físico de Cohetes
+Descripción: Simulador interactivo de cohetes multietapa que utiliza mecánica clásica, masa variable y arrastre exponencial para modelar lanzamientos e inserciones orbitales precisas mediante integración numérica.
+Nombre del autor: Mateo González
+Correo electrónico: mateo.gonzalez@udea.edu.co
