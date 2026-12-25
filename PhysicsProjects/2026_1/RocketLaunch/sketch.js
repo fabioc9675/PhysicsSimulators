@@ -884,7 +884,12 @@ function actualizar_mision() {
     let sin_combustible = !etapa || !etapa.activa || etapa.m_comb_restante <= 0;
     let periapsis_ok = orb.rp >= ALTURA_SEGURIDAD;
 
-    if (sin_combustible || periapsis_ok) {
+    // Corrección 2026: si la etapa se agotó y queda otra, verificar_burnout()
+    // hace la separación. Antes se apagaba aquí y la etapa siguiente no encendía.
+    let falta_separar = etapa && etapa.activa && etapa.m_comb_restante <= 0 &&
+                        etapa_actual + 1 < etapas.length;
+
+    if (periapsis_ok || (sin_combustible && !falta_separar)) {
       fase = 'coasting';
       modo_guiado = 'prograde';
       if (etapa) etapa.activa = false;

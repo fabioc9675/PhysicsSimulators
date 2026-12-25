@@ -59,7 +59,7 @@ let btnStart, btnReset;
 
 // ─────────────────────────────────────────
 function setup() {
-  createCanvas(900, 650);
+  createCanvas(900, 700); // 2026: más alto para que los botones no tapen las métricas
   textFont("Courier New");
 
   selMat = createSelect().position(650, 95).class("mi-input");
@@ -254,7 +254,7 @@ function dibujarAmbiente() {
 // ─────────────────────────────────────────
 function dibujarPanelControles() {
   setFill(C_PANEL); noStroke();
-  rect(630, 60, 250, 480, 10);
+  rect(630, 60, 250, 620, 10);
 
   setFill(C_NARANJA); textAlign(LEFT); textSize(13); textStyle(BOLD);
   text("PANEL DE CONTROL", 650, 85);
@@ -283,21 +283,21 @@ function dibujarPanelControles() {
   let dT_dt  = -P / (mass * cEsp);
 
   setFill(C_NARANJA); textSize(12); textStyle(BOLD);
-  text("METRICAS", 650, 455);
+  text("METRICAS", 650, 565);
   textStyle(NORMAL); textSize(11);
 
-  setFill(C_TEXTO);    text("Tiempo:",   650, 475);
-  setFill(C_AMARILLO); textAlign(RIGHT); text(simTime.toFixed(1) + " s",      870, 475); textAlign(LEFT);
-  setFill(C_TEXTO);    text("Potencia:", 650, 492);
-  setFill(C_NARANJA);  textAlign(RIGHT); text(abs(P).toFixed(1) + " W",       870, 492); textAlign(LEFT);
-  setFill(C_TEXTO);    text("dT/dt:",    650, 509);
-  setFill(C_AZUL);     textAlign(RIGHT); text(dT_dt.toFixed(3) + " C/s",      870, 509); textAlign(LEFT);
+  setFill(C_TEXTO);    text("Tiempo:",   650, 585);
+  setFill(C_AMARILLO); textAlign(RIGHT); text(simTime.toFixed(1) + " s",      870, 585); textAlign(LEFT);
+  setFill(C_TEXTO);    text("Potencia:", 650, 602);
+  setFill(C_NARANJA);  textAlign(RIGHT); text(abs(P).toFixed(1) + " W",       870, 602); textAlign(LEFT);
+  setFill(C_TEXTO);    text("dT/dt:",    650, 619);
+  setFill(C_AZUL);     textAlign(RIGHT); text(dT_dt.toFixed(3) + " C/s",      870, 619); textAlign(LEFT);
 
   noStroke();
-  setFill(C_NARANJA); rect(650, 525, 10, 10);
-  setFill(C_TEXTO);   textSize(10); textAlign(LEFT); text("T objeto",    665, 534);
-  setFill(C_AZUL);    rect(650, 542, 10, 10);
-  setFill(C_TEXTO);   text("T ambiente", 665, 551);
+  setFill(C_NARANJA); rect(650, 635, 10, 10);
+  setFill(C_TEXTO);   textSize(10); textAlign(LEFT); text("T objeto",    665, 644);
+  setFill(C_AZUL);    rect(650, 652, 10, 10);
+  setFill(C_TEXTO);   text("T ambiente", 665, 661);
 }
 
 // ─────────────────────────────────────────

@@ -739,3 +739,39 @@ body { margin: 0; padding: 16px; background: #eceef3; font-family: Helvetica, Ar
   </div>
 `);
 }
+
+// ============================================================
+// AJUSTE AL ANCHO DE LA PÁGINA (2026)
+// Reduce la vista cuando el panel es más angosto que la simulación
+// y corrige la posición del ratón. No cambia la física.
+// ============================================================
+{
+  const ANCHO = 1000; // ancho original en píxeles
+  let escala = 1;
+  const ajustar = () => {
+    const cuerpo = document.body;
+    const disponible = document.documentElement.clientWidth;
+    escala = Math.max(0.5, Math.min(1, disponible / ANCHO));
+    const m = getComputedStyle(cuerpo);
+    const margen = parseFloat(m.marginLeft) + parseFloat(m.marginRight);
+    document.documentElement.style.overflow = "auto";
+    cuerpo.style.overflow = "visible";
+    cuerpo.style.position = "absolute";
+    cuerpo.style.top = "0";
+    cuerpo.style.left = "0";
+    cuerpo.style.width = disponible / escala - margen + "px";
+    cuerpo.style.transformOrigin = "0 0";
+    cuerpo.style.transform = "scale(" + escala + ")";
+  };
+  ajustar();
+  window.addEventListener("load", ajustar);
+  window.addEventListener("resize", ajustar);
+  const original = p5.prototype._updateNextMouseCoords;
+  p5.prototype._updateNextMouseCoords = function (e) {
+    original.call(this, e);
+    if (escala !== 1) {
+      this._setProperty("mouseX", this.mouseX / escala);
+      this._setProperty("mouseY", this.mouseY / escala);
+    }
+  };
+}
