@@ -1,0 +1,5 @@
+Nombre: Trompo lagrangiano
+Descripción: Simulación 3D interactiva de un trompo simétrico ideal, resolviendo ecuaciones de Euler-Lagrange para modelar precesión, nutación y spin de forma estrictamente conservativa.
+Autores: Hugo Fernando Bocanegra Sánchez
+Correos: hugo.bocanegra@udea.edu.co
+Curso: Laboratorio avanzado 3 2026-1

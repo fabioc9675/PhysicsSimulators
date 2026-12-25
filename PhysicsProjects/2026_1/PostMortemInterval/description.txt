@@ -1,0 +1,5 @@
+Nombre: Intervalo post-mortem
+Descripción: Simulación que estima el intervalo post-mortem usando la temperatura, la humedad y la entomofauna cadavérica.
+Autores: Luisa Fernanda Giraldo Valencia, David Gómez Vallejo
+Correos: luisa.giraldo7@udea.edu.co, david.gomezv@udea.edu.co
+Curso: Simulaciones para la ciencia 2026-1

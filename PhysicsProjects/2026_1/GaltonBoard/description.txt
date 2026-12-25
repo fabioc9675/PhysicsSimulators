@@ -1,0 +1,5 @@
+Nombre: Máquina de Galton
+Descripción: Explora de forma visual e interactiva la distribución normal y la uniforme mediante la Máquina de Galton y un laboratorio de simulación dinámica.
+Autores: Lizeth D. Jaramillo G., Karen M. Serna B.
+Correos: lizethd.jaramillog@udea.edu.co, karen.sernab@udea.edu.co
+Curso: Simulaciones para la ciencia 2026-1

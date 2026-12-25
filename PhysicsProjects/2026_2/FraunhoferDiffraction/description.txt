@@ -1,0 +1,5 @@
+Nombre: Difracción de plano lejano (Fraunhofer)
+Descripción: Visualiza la difracción de Fraunhofer en dos dimensiones mediante aperturas de distintas geometrías y una transformada rápida de Fourier.
+Autores: José Manuel Camacho Olaya, Juan Esteban Garces Duran, Sebastián Eladio Mena Torres
+Correos: jose.camacho1@udea.edu.co, juan.garces2@udea.edu.co, sebastian.mena@udea.edu.co
+Curso: Laboratorio avanzado 3 2026-2

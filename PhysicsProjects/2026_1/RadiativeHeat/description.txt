@@ -1,0 +1,5 @@
+Nombre: Transferencia de calor por radiación
+Descripción: Simulación interactiva que modela la transferencia de calor por radiación térmica, fundamentada en las leyes de Stefan-Boltzmann y Planck, con parámetros físicos ajustables.
+Autores: Mateo Caballero Serna, Juan Pablo Otalvaro, Sebastian Gaviria Giraldo
+Correos: mateo.caballero@udea.edu.co, juan.otalvaro1@udea.edu.co, sebastian.gaviriag@udea.edu.co
+Curso: Laboratorio avanzado 3 2026-1

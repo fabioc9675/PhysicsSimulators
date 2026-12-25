@@ -1,0 +1,5 @@
+Nombre: Casimir dinámico luminoso
+Descripción: Simulación de luz generada en una cavidad de espejos por oscilación dinámica del vacío.
+Autores: Juan Jose Montoya Sanchez, Jose David Ortiz Campo
+Correos: juan.montoya110@udea.edu.co, jose.ortizc@udea.edu.co
+Curso: Laboratorio avanzado 3 2026-1

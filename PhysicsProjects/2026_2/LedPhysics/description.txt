@@ -1,0 +1,5 @@
+Nombre: Física del diodo LED
+Descripción: Simulación interactiva de la unión p-n de un LED: diagrama de bandas, recombinación radiativa, curva corriente-voltaje y espectro de emisión según material y temperatura.
+Autores: Eyderson Jaramillo Balanta
+Correos: eyderson.jaramillo@udea.edu.co
+Curso: Laboratorio avanzado 3 2026-2

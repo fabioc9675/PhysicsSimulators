@@ -1,0 +1,5 @@
+Nombre: Lentes gravitacionales
+Descripción: Simulación interactiva de la deflexión de luz por masas compactas, modelando lentes gravitacionales y el Anillo de Einstein predichos por la Relatividad General.
+Autores: Natalia Echeverri Duran
+Correos: natalia.echeverrid@udea.edu.co
+Curso: Laboratorio avanzado 3 2026-1

@@ -1,0 +1,5 @@
+Nombre: Puntos de Lagrange del sistema Tierra-Luna
+Descripción: Simulación del movimiento de un cohete en el sistema Tierra-Luna con los puntos de Lagrange.
+Autores: Juliana del Valle Pérez, Juan Fernando Jaramillo
+Correos: juliana.delvalle1@udea.edu.co, juanf.jaramillo@udea.edu.co
+Curso: Laboratorio avanzado 3 2026-1
