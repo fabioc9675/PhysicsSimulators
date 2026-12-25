@@ -1,7 +1,7 @@
 /*************************************************************
  *********** Motor de Simulación Física de Cohetes ***********
  *************************************************************
- ** Autor: Mateo Chavarria Gonzalez                                            **
+ ** Autor: Mateo Chavarría González                                            **
  ** Institución: Universidad de Antioquia                                **
  ** Curso: Simulaciones para la ciencia  2026-1                    **
  *************************************************************/
