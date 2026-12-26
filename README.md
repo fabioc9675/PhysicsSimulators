@@ -34,4 +34,13 @@ La forma más fácil es abrirla en la [página](https://fabioc9675.github.io/sim
 
 ## Créditos y licencia
 
-Los autores están en el código o en los documentos de cada proyecto. La licencia de uso está en definición; mientras tanto, para reutilizar el material escriba a fabian.castano@udea.edu.co.
+Los autores están en el código o en los documentos de cada proyecto.
+
+- **Código:** licencia [MIT](LICENSE).
+- **Documentos de teoría y actividades (PDF y sus fuentes):** licencia [CC BY 4.0](LICENSE-docs.txt).
+
+Puede usar, modificar y compartir el material, siempre que dé crédito a los autores del proyecto e indique los cambios que hizo en los documentos.
+
+Estas licencias no cubren el material de terceros, que conserva la suya: las librerías incluidas (p5.js y grafica.js, con licencia LGPL), los logos de la Universidad de Antioquia y las imágenes o sonidos tomados de otras fuentes.
+
+*License: code under MIT, documents under CC BY 4.0. Third-party material (libraries, logos, images and sounds from other sources) keeps its own license.*
