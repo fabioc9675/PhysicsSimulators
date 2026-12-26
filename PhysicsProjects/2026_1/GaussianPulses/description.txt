@@ -1,0 +1,5 @@
+Nombre: Pulsos gaussianos unidimensionales
+Descripción: Modela, con pulsos gaussianos unidimensionales, cómo cambia una onda electromagnética cuando ingresa en un medio material.
+Autores: Jose Daniel Villada Godoy, Tomás Gómez Zuleta
+Correos: jdaniel.villada@udea.edu.co, tomas.gomez@udea.edu.co
+Curso: Laboratorio avanzado 3 2026-1

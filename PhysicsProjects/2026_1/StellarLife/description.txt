@@ -1,0 +1,14 @@
+- Nombre de la simulación: Vida de una estrella
+-  Descripción: Simulación interactiva en JavaScript que representa la evolución estelar a partir de la masa inicial, estimando temperatura, radio, luminosidad y tiempo de vida.
+- Autores: Miguel Angel Pico Arenas y Kevin Orlando Vargas Sotelo
+- Correo electrónico: miguel.pico@udea.edu.co; kevin.vargas@udea.edu.co
+
+
+La simulación utiliza las siguientes librerías:
+
+1. p5.js 1.9.4
+   Es la librería principal usada para crear el lienzo de dibujo, animaciones,
+   figuras, colores, texto, funciones matemáticas, interacción y escenas gráficas.
+
+2. p5.dom.min.js
+   Se utiliza para crear y controlar elementos de interfaz dentro de la simulación

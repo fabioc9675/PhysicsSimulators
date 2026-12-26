@@ -1,0 +1,5 @@
+Nombre: Geometría diferencial para física
+Descripción: Construye superficies, calcula su curvatura y la aplica a geodésicas, péndulo de Foucault, desviación geodésica, peonza asimétrica y geometría de Schwarzschild.
+Autores: Santiago Eduardo Aristizabal Montoya
+Correos: eduardo.aristizabal@udea.edu.co
+Curso: Laboratorio avanzado 3 2026-2

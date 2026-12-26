@@ -1,0 +1,5 @@
+Nombre: Caída geodésica en Kerr
+Descripción: Simulación interactiva de geodésicas en el espacio-tiempo de Kerr: caída de partículas, ergosfera, horizontes, órbitas prógradas y retrógradas, ISCO y arrastre de marcos.
+Autores: Tomás Uberney Gómez González
+Correos: tomas.gomezg@udea.edu.co
+Curso: Laboratorio avanzado 3 2026-2

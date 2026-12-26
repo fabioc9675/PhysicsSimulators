@@ -1,0 +1,5 @@
+Nombre: Campos eléctricos: problemas clásicos
+Descripción: Campo eléctrico 3D de un alambre infinito, una esfera conductora y un anillo: líneas de campo y fuerza sobre una carga de prueba.
+Autores: Sofía Moscoso, Laura Bolívar, Angélica Vanegas
+Correos: sofia.moscoso@udea.edu.co, laura.velasquezb1@udea.edu.co, angelica.vanegas@udea.edu.co
+Curso: Laboratorio avanzado 3 2026-2

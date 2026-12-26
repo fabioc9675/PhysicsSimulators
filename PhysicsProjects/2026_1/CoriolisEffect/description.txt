@@ -1,0 +1,5 @@
+Nombre: Efecto Coriolis
+Descripción: Simulación que permite observar el efecto Coriolis para un sistema 2D comparando un observador inercial con uno no inercial.
+Autores: Kevin Albeiro Zapata Ciro
+Correos: Albeiro.zapata@udea.edu.co
+Curso: Laboratorio avanzado 3 2026-1

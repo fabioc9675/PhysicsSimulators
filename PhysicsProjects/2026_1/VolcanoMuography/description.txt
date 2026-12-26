@@ -1,0 +1,5 @@
+Nombre: Muografía de volcanes
+Descripción: Simula un detector de muones en la base de un volcán, que realiza una gráfica de densidad para conocer su tomografía interna.
+Autores: Juan José Palacio Pérez
+Correos: juan.palacio10@udea.edu.co
+Curso: Simulaciones para la ciencia 2026-1

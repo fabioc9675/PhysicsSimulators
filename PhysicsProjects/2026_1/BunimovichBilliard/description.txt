@@ -1,0 +1,5 @@
+Nombre: Billar de Bunimovich caótico
+Descripción: Partículas en un estadio geométrico demuestran caos determinista: trayectorias casi idénticas divergen exponencialmente tras múltiples rebotes.
+Autores: Santiago Hernández Torres
+Correos: santiago.hernandez1@udea.edu.co
+Curso: Laboratorio avanzado 3 2026-1

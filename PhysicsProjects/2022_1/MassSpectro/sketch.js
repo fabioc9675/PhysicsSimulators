@@ -13,8 +13,13 @@ var numpart = 0; //número de particulas, se inicializa en 0
 //se inicia función setup de estructura inicial
 function setup() {
   // se determina el tamaño de la ventana de la simulación para que sea cuadrada
+  // Corrección 2026: en pantallas de alta densidad canvas.width es el doble
+  // y las partículas quedaban por fuera de la vista.
+  pixelDensity(1);
   if (windowWidth > windowHeight) createCanvas(windowWidth, windowWidth);
   else createCanvas(windowHeight, windowHeight);
+  img1 = fondoCampo(false); // campo entrante
+  img2 = fondoCampo(true); // campo saliente
 
   textStyle(BOLDITALIC);
   textSize(16);
@@ -96,13 +101,33 @@ function DeleteParticles() {
   numpart = 0; // se cambia el número de particulas a cero
 }
 //función  que carga las imagenes para el campo saliendo o entrando(punto o cruz)
-function preload() {
-  img1 = loadImage(
-    "https://raw.githubusercontent.com/arestrepogiraldo2200/LabSimulation/master/1.png"
-  );
-  img2 = loadImage(
-    "https://raw.githubusercontent.com/arestrepogiraldo2200/LabSimulation/master/2.png"
-  );
+// Corrección 2026: las dos imágenes originales estaban en un repositorio
+// externo que ya no existe. Ahora los fondos se dibujan aquí.
+// B > 0 sale de la pantalla (puntos) y B < 0 entra (cruces).
+function fondoCampo(sale) {
+  let g = createGraphics(width, height);
+  g.pixelDensity(1);
+  g.background("#D9E8E9");
+  g.stroke(120, 150, 155);
+  g.strokeWeight(1.5);
+  let paso = 60;
+  let r = 8;
+  for (let x = paso / 2; x < width; x += paso) {
+    for (let y = paso / 2; y < height; y += paso) {
+      if (sale) {
+        g.noFill();
+        g.circle(x, y, 2 * r);
+        g.fill(120, 150, 155);
+        g.circle(x, y, 3);
+      } else {
+        g.line(x - r, y - r, x + r, y + r);
+        g.line(x - r, y + r, x + r, y - r);
+      }
+    }
+  }
+  let img = g.get();
+  g.remove();
+  return img;
 }
 
 //esta función nos permite dibujar cada frame de la simulación

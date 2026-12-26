@@ -1,0 +1,5 @@
+Nombre: Fuente de fotones entrelazados
+Descripción: Simulación interactiva de una fuente BBO tipo I cruzada de fotones entrelazados para explorar polarización, curvas de visibilidad y desigualdad CHSH.
+Autores: Jerónimo Loaiza Sarmiento, Miguel Ángel Giraldo, Felipe Quitián Gallego
+Correos: jeronimo.loaiza@udea.edu.co, miguel.giraldo2@udea.edu.co, felipe.quitiang@udea.edu.co
+Curso: Laboratorio avanzado 3 2026-2
