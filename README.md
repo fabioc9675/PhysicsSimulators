@@ -4,9 +4,9 @@ This repository was create to share the code of physics simulators developed by 
 - **Página:** https://fabioc9675.github.io/simulaciones-fisica
 - **Código de la página e instalación:** https://github.com/fabioc9675/simulaciones-fisica/tree/devFabian#readme
 
-*English summary: each folder of `PhysicsProjects` has one student project with its p5.js code, a theory document and an activity, both in Spanish. The current version is in the branch `devFabian`. To install or copy the whole web page, see the link above.*
+*English summary: each folder of `PhysicsProjects` has one student project with its p5.js code, a theory document and an activity, both in Spanish. The main branch is `main`; the page reads the simulations from the branch `devFabian`. To install or copy the whole web page, see the link above.*
 
-La versión actual está en la rama `devFabian`.
+La rama principal es `main`. La página lee las simulaciones desde la rama `devFabian`, donde se suben primero los cambios.
 
 ## Contenido
 
